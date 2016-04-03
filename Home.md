@@ -35,9 +35,9 @@ addon, chrome, social media, tabs, easy , realtime, pingify
 Piyush Tripathi @ Texas A&M University
 
 # v1: 
-works only for social media(twitter and facebook)
+works only for social media(twitter and facebook and linkedin)
 # v2 : 
-works for all the updatable tabs
+works for all the updatable tabs(including Gmail)
 
 
 
